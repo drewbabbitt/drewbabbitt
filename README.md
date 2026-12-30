@@ -5,6 +5,7 @@
 **Founder of [DrewbIT](https://github.com/drewbabbitt/DrewbIT)** — automation services for small & mid-sized businesses:
 - 🤖 [AP Invoice Match Bot (POC)](https://github.com/drewbabbitt/DrewbIT/tree/main/poc-invoice-automation) — routes every invoice to a ledger or a reasoned exception (duplicate, price variance, over-limit, no-PO). Pure stdlib Python, zero dependencies, 8/8 unit tests.
 - 📐 [90-Day Blueprint + SOURCES.md](https://github.com/drewbabbitt/DrewbIT) — the build plan, with every source, tool, and inspiration cited.
+- 📣 [Social & Automation Blueprint](https://github.com/drewbabbitt/DrewbIT/blob/main/automation/AUTOMATION-BLUEPRINT.md) — compliant Instagram/Facebook automation on self-hosted n8n: comment-to-DM lead capture, 24h-window DM responders, publishing pipelines, insights reporting.
 
 **Also in the portfolio:** client websites & brand kits (see pins below), and a homelab cluster running media, monitoring, and Proxmox.
 
